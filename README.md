@@ -1,21 +1,48 @@
 # DataStructures
 
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=for-the-badge)
+Core data structures implemented in Java, each with a Swing visualizer.
 
-## About
+## Overview
 
-**DataStructures** is a Java application that implements and visually demonstrates core data structures from scratch. Built with **Java AWT and Swing**, it pairs each data structure implementation with a dedicated visualizer, letting you watch insertions, deletions, and traversals play out in a graphical UI rather than just reading output in a terminal.
+DataStructures implements classic data structures from scratch and pairs them with graphical visualizers, so insertions, deletions and traversals can be watched in a window instead of read from terminal output.
 
 ## Features
 
-- Implements 13 data structures from scratch: Graph, Singly Linked List, Doubly Linked List, ArrayList, Binary Tree, AVL Tree, Red-Black Tree, Queue, Stack, Map, Set, Max Heap, and Min Heap
-- Dedicated Swing-based visualizer classes for Binary Trees, Heaps, Linked Lists, Queues, and Stacks
-- Controller and View classes provide a clean separation between data structure logic and UI rendering
-- Each structure supports standard operations including insertion, deletion, and traversal
-- Object-oriented design with reusable base components shared across visualizers
+- 13 data structures: Graph, Singly Linked List, Doubly Linked List, ArrayList, Binary Tree, AVL Tree, Red-Black Tree, Queue, Stack, Map, Set, Max Heap and Min Heap
+- Swing visualizers for binary trees, heaps, linked lists, queues and stacks
+- Insertion, deletion and traversal for each structure
+- Controller and view classes separate the data structure logic from rendering
 
-## Technology Stack
+## Tech Stack
 
-- **Language**: Java
-- **UI**: Java AWT, Swing
-- **Build**: Maven
+- **Language:** Java
+- **Framework:** Java AWT and Swing
+- **Tools:** Maven
+
+## Architecture
+
+A Maven project in `DataStructureVisualization/`. The implementations are in `com.example.datastructures`, the visualizers and their controllers and views sit beside them, and `Main.java` starts the application.
+
+## Getting Started
+
+### Prerequisites
+
+- A JDK
+- Maven
+
+### Installation
+
+```sh
+git clone https://github.com/aprameyak/DataStructures.git
+cd DataStructures
+cd DataStructureVisualization
+mvn compile
+```
+
+### Usage
+
+Run `com.example.Main` from your IDE, or with Maven if you add the exec plugin.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
